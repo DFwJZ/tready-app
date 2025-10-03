@@ -1,7 +1,5 @@
-# Private keys - NEVER commit these
+# Private keys only - NEVER commit these
 private-key.pem
-*.pem.private
-*.key
 
 # Environment files
 .env
